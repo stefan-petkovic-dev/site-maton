@@ -1,0 +1,206 @@
+[
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/AnimatedCounter.tsx",
+    "message": "className \"stats-band-value\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/FaqAccordion.tsx",
+    "message": "className \"faq-answer-wrap\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/Footer.tsx",
+    "message": "className \"footer-link\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/HomeHero.tsx",
+    "message": "className \"hero\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/HomeHero.tsx",
+    "message": "className \"hero-inner\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/HomeHero.tsx",
+    "message": "className \"hero-eyebrow\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/HomeHero.tsx",
+    "message": "className \"icon-check\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/HomeHero.tsx",
+    "message": "className \"hero-cta-row\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/HorizontalScroller.tsx",
+    "message": "className \"service-card\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/LogoMarquee.tsx",
+    "message": "className \"logo-marquee-track\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/MotionReveal.tsx",
+    "message": "className \"features-section\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/Nav.tsx",
+    "message": "className \"nav-drawer-close\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/Nav.tsx",
+    "message": "className \"nav-drawer-link\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/Nav.tsx",
+    "message": "className \"nav-drawer-cta\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/Nav.tsx",
+    "message": "className \"nav-links\" used but not defined in globals.css"
+  },
+  {
+    "severity": "medium",
+    "category": "css-drift",
+    "file": "components/Nav.tsx",
+    "message": "className \"nav-hamburger\" used but not defined in globals.css"
+  },
+  {
+    "severity": "high",
+    "category": "dynamism",
+    "file": "app/not-found.tsx",
+    "message": "Underpowered page — only 0 scroll-reveal wrap(s) (need ≥ 3); no interactive primitive (FaqAccordion / HorizontalScroller / AnimatedCounter / AnimatePresence)"
+  },
+  {
+    "severity": "high",
+    "category": "dynamism",
+    "file": "app/privacy/page.tsx",
+    "message": "Underpowered page — only 0 scroll-reveal wrap(s) (need ≥ 3); no interactive primitive (FaqAccordion / HorizontalScroller / AnimatedCounter / AnimatePresence)"
+  },
+  {
+    "severity": "high",
+    "category": "dynamism",
+    "file": "app/sitemap-page/page.tsx",
+    "message": "Underpowered page — only 0 scroll-reveal wrap(s) (need ≥ 3); no interactive primitive (FaqAccordion / HorizontalScroller / AnimatedCounter / AnimatePresence)"
+  },
+  {
+    "severity": "high",
+    "category": "dynamism",
+    "file": "app/terms/page.tsx",
+    "message": "Underpowered page — only 0 scroll-reveal wrap(s) (need ≥ 3); no interactive primitive (FaqAccordion / HorizontalScroller / AnimatedCounter / AnimatePresence)"
+  },
+  {
+    "severity": "high",
+    "category": "a11y-runtime",
+    "file": "app/privacy/page.tsx",
+    "message": "[mobile] aria-hidden-focus: Ensure aria-hidden elements are not focusable nor contain focusable elements (1 node(s))",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\privacy-mobile.png"
+  },
+  {
+    "severity": "high",
+    "category": "a11y-runtime",
+    "file": "app/privacy/page.tsx",
+    "message": "[tablet] aria-hidden-focus: Ensure aria-hidden elements are not focusable nor contain focusable elements (1 node(s))",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\privacy-tablet.png"
+  },
+  {
+    "severity": "medium",
+    "category": "dead-button",
+    "message": "Button \"\" could not be clicked (not visible or interactable)",
+    "file": "app/privacy/page.tsx",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\privacy-desktop.png"
+  },
+  {
+    "severity": "medium",
+    "category": "dead-button",
+    "message": "Button \"\" could not be clicked (not visible or interactable)",
+    "file": "app/privacy/page.tsx",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\privacy-desktop.png"
+  },
+  {
+    "severity": "high",
+    "category": "a11y-runtime",
+    "file": "app/sitemap-page/page.tsx",
+    "message": "[mobile] aria-hidden-focus: Ensure aria-hidden elements are not focusable nor contain focusable elements (1 node(s))",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\sitemap-page-mobile.png"
+  },
+  {
+    "severity": "high",
+    "category": "a11y-runtime",
+    "file": "app/sitemap-page/page.tsx",
+    "message": "[tablet] aria-hidden-focus: Ensure aria-hidden elements are not focusable nor contain focusable elements (1 node(s))",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\sitemap-page-tablet.png"
+  },
+  {
+    "severity": "medium",
+    "category": "dead-button",
+    "message": "Button \"\" could not be clicked (not visible or interactable)",
+    "file": "app/sitemap-page/page.tsx",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\sitemap-page-desktop.png"
+  },
+  {
+    "severity": "medium",
+    "category": "dead-button",
+    "message": "Button \"\" could not be clicked (not visible or interactable)",
+    "file": "app/sitemap-page/page.tsx",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\sitemap-page-desktop.png"
+  },
+  {
+    "severity": "high",
+    "category": "a11y-runtime",
+    "file": "app/terms/page.tsx",
+    "message": "[mobile] aria-hidden-focus: Ensure aria-hidden elements are not focusable nor contain focusable elements (1 node(s))",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\terms-mobile.png"
+  },
+  {
+    "severity": "high",
+    "category": "a11y-runtime",
+    "file": "app/terms/page.tsx",
+    "message": "[tablet] aria-hidden-focus: Ensure aria-hidden elements are not focusable nor contain focusable elements (1 node(s))",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\terms-tablet.png"
+  },
+  {
+    "severity": "medium",
+    "category": "dead-button",
+    "message": "Button \"\" could not be clicked (not visible or interactable)",
+    "file": "app/terms/page.tsx",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\terms-desktop.png"
+  },
+  {
+    "severity": "medium",
+    "category": "dead-button",
+    "message": "Button \"\" could not be clicked (not visible or interactable)",
+    "file": "app/terms/page.tsx",
+    "screenshot": "C:\\Users\\stefa\\Desktop\\website-output\\maton\\build\\visual-screenshots\\terms-desktop.png"
+  }
+]
